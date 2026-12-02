@@ -843,6 +843,7 @@ html[dir="rtl"] .infobar-leave-active {
 
 .media-toolbar-select-all {
   width: 1.1rem;
+  height: 1.1rem;
   margin: 1rem;
 }
 

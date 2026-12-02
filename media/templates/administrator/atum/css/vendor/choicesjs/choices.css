@@ -412,6 +412,7 @@
 }
 
 .choices__list--single {
+  width: 90%;
   padding: 7px 16px 0 4px;
 }
 
@@ -458,6 +459,9 @@
   appearance: none;
   background: none;
   border: 0;
+  flex: 0 0 24px;
+  block-size: 24px;
+  inline-size: 24px;
   padding: 0 10px;
   position: relative;
 }
@@ -466,7 +470,9 @@
   text-align: center;
   text-indent: 0;
   content: "×";
-  display: block;
+  justify-content: center;
+  align-items: center;
+  display: flex;
   position: absolute;
   inset: 0;
 }
@@ -481,22 +487,22 @@
 
 .choices[data-type*="select-one"] .choices__inner, .choices[data-type*="select-multiple"] .choices__inner {
   cursor: pointer;
-  background: url("../../../images/select-bg.svg?v=61ee2e") 100% / 116rem no-repeat;
+  background: url("../../../images/select-bg.svg?v=8989c4") 100% / 116rem no-repeat;
   background-color: var(--template-bg-light);
   padding-inline-end: 3rem;
 }
 
 [dir="rtl"] .choices[data-type*="select-one"] .choices__inner, [dir="rtl"] .choices[data-type*="select-multiple"] .choices__inner {
-  background: url("../../../images/select-bg-rtl.svg?v=61ee2e") 0 / 116rem no-repeat;
+  background: url("../../../images/select-bg-rtl.svg?v=8989c4") 0 / 116rem no-repeat;
   background-color: var(--template-bg-light);
 }
 
 [data-bs-theme="dark"] .choices[data-type*="select-one"] .choices__inner, [data-bs-theme="dark"] .choices[data-type*="select-multiple"] .choices__inner {
-  background: #007db0 url("../../../images/select-bg-dark.svg?v=61ee2e") 100% / 116rem no-repeat;
+  background: #007db0 url("../../../images/select-bg-dark.svg?v=8989c4") 100% / 116rem no-repeat;
 }
 
 [dir="rtl"] [data-bs-theme="dark"] .choices[data-type*="select-one"] .choices__inner, [dir="rtl"] [data-bs-theme="dark"] .choices[data-type*="select-multiple"] .choices__inner, [dir="rtl"][data-bs-theme="dark"] .choices[data-type*="select-one"] .choices__inner, [dir="rtl"][data-bs-theme="dark"] .choices[data-type*="select-multiple"] .choices__inner {
-  background: #007db0 url("../../../images/select-bg-rtl-dark.svg?v=61ee2e") 0 / 116rem no-repeat;
+  background: #007db0 url("../../../images/select-bg-rtl-dark.svg?v=8989c4") 0 / 116rem no-repeat;
 }
 
 .choices[data-type*="select-one"] .choices__input {
@@ -511,8 +517,8 @@
 .choices[data-type*="select-one"] .choices__button_joomla {
   opacity: .5;
   border-radius: 10em;
-  block-size: 20px;
-  inline-size: 20px;
+  block-size: 24px;
+  inline-size: 24px;
   margin-block-start: -10px;
   margin-inline-end: 50px;
   padding: 0;

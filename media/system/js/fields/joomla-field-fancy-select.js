@@ -98,6 +98,7 @@ window.customElements.define('joomla-field-fancy-select', class extends HTMLElem
     }
   }
   doConnect() {
+    var _this$select$labels$, _this$select$labels;
     // Get a <select> element
     this.select = this.querySelector('select');
     if (!this.select) {
@@ -150,7 +151,8 @@ window.customElements.define('joomla-field-fancy-select', class extends HTMLElem
       // Redefine some classes
       classNames: {
         button: 'choices__button_joomla' // It is need because an original styling use unavailable Icon.svg file
-      }
+      },
+      labelId: (_this$select$labels$ = (_this$select$labels = this.select.labels) == null || (_this$select$labels = _this$select$labels[0]) == null ? void 0 : _this$select$labels.id) != null ? _this$select$labels$ : ''
     });
 
     // Handle typing of custom Term

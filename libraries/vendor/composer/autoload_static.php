@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInita6b35f787925a089f2646438929954ce
+class ComposerStaticInitc5d04e5f4a467c4d167dc0fdebc2b909
 {
     public static $files = array (
         '6e3fae29631ef280660b3cdad06f25a8' => __DIR__ . '/..' . '/symfony/deprecation-contracts/function.php',
@@ -986,6 +986,7 @@ class ComposerStaticInita6b35f787925a089f2646438929954ce
         'Joomla\\CMS\\Captcha\\Exception\\CaptchaNotFoundException' => __DIR__ . '/../../..' . '/libraries/src/Captcha/Exception/CaptchaNotFoundException.php',
         'Joomla\\CMS\\Captcha\\Google\\HttpBridgePostRequestMethod' => __DIR__ . '/../../..' . '/libraries/src/Captcha/Google/HttpBridgePostRequestMethod.php',
         'Joomla\\CMS\\Categories\\Categories' => __DIR__ . '/../../..' . '/libraries/src/Categories/Categories.php',
+        'Joomla\\CMS\\Categories\\CategoryChangeTrait' => __DIR__ . '/../../..' . '/libraries/src/Categories/CategoryChangeTrait.php',
         'Joomla\\CMS\\Categories\\CategoryFactory' => __DIR__ . '/../../..' . '/libraries/src/Categories/CategoryFactory.php',
         'Joomla\\CMS\\Categories\\CategoryFactoryInterface' => __DIR__ . '/../../..' . '/libraries/src/Categories/CategoryFactoryInterface.php',
         'Joomla\\CMS\\Categories\\CategoryInterface' => __DIR__ . '/../../..' . '/libraries/src/Categories/CategoryInterface.php',
@@ -2987,9 +2988,11 @@ class ComposerStaticInita6b35f787925a089f2646438929954ce
         'Symfony\\Component\\HttpClient\\Internal\\Canary' => __DIR__ . '/..' . '/symfony/http-client/Internal/Canary.php',
         'Symfony\\Component\\HttpClient\\Internal\\ClientState' => __DIR__ . '/..' . '/symfony/http-client/Internal/ClientState.php',
         'Symfony\\Component\\HttpClient\\Internal\\CurlClientState' => __DIR__ . '/..' . '/symfony/http-client/Internal/CurlClientState.php',
+        'Symfony\\Component\\HttpClient\\Internal\\Dechunker' => __DIR__ . '/..' . '/symfony/http-client/Internal/Dechunker.php',
         'Symfony\\Component\\HttpClient\\Internal\\DnsCache' => __DIR__ . '/..' . '/symfony/http-client/Internal/DnsCache.php',
         'Symfony\\Component\\HttpClient\\Internal\\HttplugWaitLoop' => __DIR__ . '/..' . '/symfony/http-client/Internal/HttplugWaitLoop.php',
         'Symfony\\Component\\HttpClient\\Internal\\NativeClientState' => __DIR__ . '/..' . '/symfony/http-client/Internal/NativeClientState.php',
+        'Symfony\\Component\\HttpClient\\Internal\\OutgoingRequest' => __DIR__ . '/..' . '/symfony/http-client/Internal/OutgoingRequest.php',
         'Symfony\\Component\\HttpClient\\Internal\\PushedResponse' => __DIR__ . '/..' . '/symfony/http-client/Internal/PushedResponse.php',
         'Symfony\\Component\\HttpClient\\Messenger\\PingWebhookMessage' => __DIR__ . '/..' . '/symfony/http-client/Messenger/PingWebhookMessage.php',
         'Symfony\\Component\\HttpClient\\Messenger\\PingWebhookMessageHandler' => __DIR__ . '/..' . '/symfony/http-client/Messenger/PingWebhookMessageHandler.php',
@@ -3663,6 +3666,7 @@ class ComposerStaticInita6b35f787925a089f2646438929954ce
         'enshrined\\svgSanitize\\ElementReference\\Subject' => __DIR__ . '/..' . '/enshrined/svg-sanitize/src/ElementReference/Subject.php',
         'enshrined\\svgSanitize\\ElementReference\\Usage' => __DIR__ . '/..' . '/enshrined/svg-sanitize/src/ElementReference/Usage.php',
         'enshrined\\svgSanitize\\Exceptions\\NestingException' => __DIR__ . '/..' . '/enshrined/svg-sanitize/src/Exceptions/NestingException.php',
+        'enshrined\\svgSanitize\\Exceptions\\RegexException' => __DIR__ . '/..' . '/enshrined/svg-sanitize/src/Exceptions/RegexException.php',
         'enshrined\\svgSanitize\\Helper' => __DIR__ . '/..' . '/enshrined/svg-sanitize/src/Helper.php',
         'enshrined\\svgSanitize\\Sanitizer' => __DIR__ . '/..' . '/enshrined/svg-sanitize/src/Sanitizer.php',
         'enshrined\\svgSanitize\\data\\AllowedAttributes' => __DIR__ . '/..' . '/enshrined/svg-sanitize/src/data/AllowedAttributes.php',
@@ -4011,9 +4015,9 @@ class ComposerStaticInita6b35f787925a089f2646438929954ce
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInita6b35f787925a089f2646438929954ce::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInita6b35f787925a089f2646438929954ce::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInita6b35f787925a089f2646438929954ce::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInitc5d04e5f4a467c4d167dc0fdebc2b909::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInitc5d04e5f4a467c4d167dc0fdebc2b909::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInitc5d04e5f4a467c4d167dc0fdebc2b909::$classMap;
 
         }, null, ClassLoader::class);
     }

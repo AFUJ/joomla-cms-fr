@@ -21,6 +21,21 @@
   display: flex;
 }
 
+@media (width <= 575.98px) {
+  .js-stools-container-bar .ordering-select {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    inline-size: 100%;
+    margin-inline-start: 0;
+  }
+
+  .js-stools-container-bar > .ordering-select {
+    inline-size: 100%;
+    margin-inline: 0;
+  }
+}
+
 .js-stools-container-filters {
   margin-bottom: 20px;
   padding: 0 20px;
@@ -42,6 +57,21 @@
 
 .js-stools-field-list + .js-stools-field-list {
   margin-inline-start: 8px;
+}
+
+@media (width <= 575.98px) {
+  .js-stools-field-list {
+    inline-size: 100%;
+    max-inline-size: 100%;
+  }
+
+  .js-stools-field-list + .js-stools-field-list {
+    margin-inline-start: 0;
+  }
+
+  .js-stools-field-list select {
+    inline-size: 100%;
+  }
 }
 
 .js-stools-field-selector .form-select {

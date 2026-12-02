@@ -2041,7 +2041,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../../../media/vendor/fontawesome-free/webfonts/fa-regular-400.woff2?v=8fcde6") format("woff2"), url("../../../media/vendor/fontawesome-free/webfonts/fa-regular-400.ttf?v=8fcde6") format("truetype");
+  src: url("../../../media/vendor/fontawesome-free/webfonts/fa-regular-400.woff2?v=5e1bba") format("woff2"), url("../../../media/vendor/fontawesome-free/webfonts/fa-regular-400.ttf?v=5e1bba") format("truetype");
 }
 
 @font-face {
@@ -2049,7 +2049,7 @@
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../../../media/vendor/fontawesome-free/webfonts/fa-solid-900.woff2?v=8fcde6") format("woff2"), url("../../../media/vendor/fontawesome-free/webfonts/fa-solid-900.ttf?v=8fcde6") format("truetype");
+  src: url("../../../media/vendor/fontawesome-free/webfonts/fa-solid-900.woff2?v=5e1bba") format("woff2"), url("../../../media/vendor/fontawesome-free/webfonts/fa-solid-900.ttf?v=5e1bba") format("truetype");
 }
 
 @font-face {
@@ -2057,7 +2057,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../../../media/vendor/fontawesome-free/webfonts/fa-brands-400.woff2?v=8fcde6") format("woff2"), url("../../../media/vendor/fontawesome-free/webfonts/fa-brands-400.ttf?v=8fcde6") format("truetype");
+  src: url("../../../media/vendor/fontawesome-free/webfonts/fa-brands-400.woff2?v=5e1bba") format("woff2"), url("../../../media/vendor/fontawesome-free/webfonts/fa-brands-400.ttf?v=5e1bba") format("truetype");
 }
 
 .fa-square-js, .fa-js-square {
@@ -9297,7 +9297,7 @@ input .icon-square:before {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../../../media/vendor/fontawesome-free/webfonts/fa-regular-400.woff2?v=8fcde6") format("woff2"), url("../../../media/vendor/fontawesome-free/webfonts/fa-regular-400.ttf?v=8fcde6") format("truetype");
+  src: url("../../../media/vendor/fontawesome-free/webfonts/fa-regular-400.woff2?v=5e1bba") format("woff2"), url("../../../media/vendor/fontawesome-free/webfonts/fa-regular-400.ttf?v=5e1bba") format("truetype");
 }
 
 .far, .fa-regular {
@@ -9314,7 +9314,7 @@ input .icon-square:before {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../../../media/vendor/fontawesome-free/webfonts/fa-solid-900.woff2?v=8fcde6") format("woff2"), url("../../../media/vendor/fontawesome-free/webfonts/fa-solid-900.ttf?v=8fcde6") format("truetype");
+  src: url("../../../media/vendor/fontawesome-free/webfonts/fa-solid-900.woff2?v=5e1bba") format("woff2"), url("../../../media/vendor/fontawesome-free/webfonts/fa-solid-900.ttf?v=5e1bba") format("truetype");
 }
 
 .fas, [class^="icon-"], [class*=" icon-"], .fa-solid {
@@ -9331,7 +9331,7 @@ input .icon-square:before {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../../../media/vendor/fontawesome-free/webfonts/fa-brands-400.woff2?v=8fcde6") format("woff2"), url("../../../media/vendor/fontawesome-free/webfonts/fa-brands-400.ttf?v=8fcde6") format("truetype");
+  src: url("../../../media/vendor/fontawesome-free/webfonts/fa-brands-400.woff2?v=5e1bba") format("woff2"), url("../../../media/vendor/fontawesome-free/webfonts/fa-brands-400.ttf?v=5e1bba") format("truetype");
 }
 
 .fab, .icon-joomla, .fa-brands {
@@ -16592,7 +16592,7 @@ textarea.form-control-lg {
 }
 
 .form-select, .custom-select {
-  --form-select-bg-img: url("../images/select-bg.svg?v=8fcde6");
+  --form-select-bg-img: url("../images/select-bg.svg?v=5e1bba");
   width: 100%;
   color: var(--body-color);
   appearance: none;
@@ -16654,7 +16654,7 @@ textarea.form-control-lg {
 }
 
 [data-bs-theme="dark"] .form-select, [data-bs-theme="dark"] .custom-select {
-  --form-select-bg-img: url("../images/select-bg-dark.svg?v=8fcde6");
+  --form-select-bg-img: url("../images/select-bg-dark.svg?v=5e1bba");
 }
 
 .form-check {
@@ -27534,6 +27534,45 @@ html.a11y_font {
   font-size: 18px;
 }
 
+html.monochrome {
+  filter: grayscale();
+}
+
+html.monochrome:after {
+  z-index: -1;
+  content: "";
+  background: var(--template-bg-dark-5);
+  block-size: 100%;
+  inline-size: 100%;
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+}
+
+html.a11y_contrast {
+  filter: contrast(115%);
+}
+
+html.monochrome.a11y_contrast {
+  filter: grayscale() contrast(115%);
+}
+
+html.a11y_highlight a, html.a11y_highlight .header-item-content {
+  border: 1px dotted red;
+  padding: 3px;
+  text-decoration: underline !important;
+}
+
+html.a11y_highlight .joomlaversion {
+  border: none;
+  padding: 0;
+  text-decoration: none !important;
+}
+
+html.a11y_highlight a.page-link {
+  padding: .375rem .75rem;
+}
+
 body {
   text-align: start;
   flex-direction: column;
@@ -27545,45 +27584,6 @@ body {
 
 body.admin, body#subhead-container {
   background-color: var(--admin-background);
-}
-
-body.monochrome {
-  filter: grayscale();
-}
-
-body.monochrome:after {
-  z-index: -1;
-  content: "";
-  background: var(--template-bg-dark-5);
-  block-size: 100%;
-  inline-size: 100%;
-  position: fixed;
-  inset-block-start: 0;
-  inset-inline-start: 0;
-}
-
-body.a11y_contrast {
-  filter: contrast(115%);
-}
-
-body.monochrome.a11y_contrast {
-  filter: grayscale() contrast(115%);
-}
-
-body.a11y_highlight a, body.a11y_highlight .header-item-content {
-  border: 1px dotted red;
-  padding: 3px;
-  text-decoration: underline !important;
-}
-
-body.a11y_highlight .joomlaversion {
-  border: none;
-  padding: 0;
-  text-decoration: none !important;
-}
-
-body.a11y_highlight a.page-link {
-  padding: .375rem .75rem;
 }
 
 h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6 {
@@ -27689,11 +27689,6 @@ a[target="_blank"]:before {
   #wrapper.d-flex {
     display: block !important;
   }
-}
-
-.text-muted {
-  color: var(--text-muted-color);
-  opacity: .7;
 }
 
 .card-columns {
@@ -28420,8 +28415,8 @@ th {
   --form-check-input-checked-bg-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
   --form-check-input-checked-bg-color: #2a69b7;
   --form-check-input-border: var(--border-width) solid var(--template-bg-dark-20);
-  --form-select-background: var(--template-bg-light) url("../images/select-bg.svg?v=8fcde6") no-repeat right center/max(100%, 116rem);
-  --form-select-background-rtl: var(--template-bg-light) url("../images/select-bg-rtl.svg?v=8fcde6") no-repeat left center/max(100%, 116rem);
+  --form-select-background: var(--template-bg-light) url("../images/select-bg.svg?v=5e1bba") no-repeat right center/max(100%, 116rem);
+  --form-select-background-rtl: var(--template-bg-light) url("../images/select-bg-rtl.svg?v=5e1bba") no-repeat left center/max(100%, 116rem);
   --form-select-border: var(--form-control-border);
   --form-select-success-bg: var(--white-offset);
   --form-select-danger-bg: var(--white-offset);
@@ -28681,8 +28676,8 @@ th {
   --atum-calendar-disabled-color: #999;
   --atum-calendar-disabled-bg: #fff;
   --atum-calendar-select-bg: var(--template-bg-light);
-  --atum-calendar-select-bg-url: url("../../images/select-bg.svg?v=8fcde6");
-  --atum-calendar-select-bg-url-rtl: url("../../images/select-bg-rtl.svg?v=8fcde6");
+  --atum-calendar-select-bg-url: url("../../images/select-bg.svg?v=5e1bba");
+  --atum-calendar-select-bg-url-rtl: url("../../images/select-bg-rtl.svg?v=5e1bba");
   --permissions-sliders-oddCol-bg: var(--template-bg-light);
   --respTable-border-bottom: 1em solid var(--template-bg-dark-80);
   --treeselect-line-color: hsl(var(--hue), 40%, 93%);
@@ -28773,8 +28768,8 @@ th {
   --form-check-input-checked-bg-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23eee' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
   --form-check-input-checked-bg-color: #007db0;
   --form-check-input-border: 1px solid #fff3;
-  --form-select-background: #007db0 url("../images/select-bg-dark.svg?v=8fcde6") no-repeat right center/max(100%, 116rem);
-  --form-select-background-rtl: #007db0 url("../images/select-bg-rtl-dark.svg?v=8fcde6") no-repeat left center/max(100%, 116rem);
+  --form-select-background: #007db0 url("../images/select-bg-dark.svg?v=5e1bba") no-repeat right center/max(100%, 116rem);
+  --form-select-background-rtl: #007db0 url("../images/select-bg-rtl-dark.svg?v=5e1bba") no-repeat left center/max(100%, 116rem);
   --form-select-border: var(--form-control-border);
   --form-select-success-bg: var(--template-sidebar-bg);
   --form-select-danger-bg: var(--template-sidebar-bg);
@@ -29029,8 +29024,8 @@ th {
   --atum-calendar-disabled-color: #4b4b4b;
   --atum-calendar-disabled-bg: #00000080;
   --atum-calendar-select-bg: #007db0;
-  --atum-calendar-select-bg-url: url("../../images/select-bg-dark.svg?v=8fcde6");
-  --atum-calendar-select-bg-url-rtl: url("../../images/select-bg-dark-rtl.svg?v=8fcde6");
+  --atum-calendar-select-bg-url: url("../../images/select-bg-dark.svg?v=5e1bba");
+  --atum-calendar-select-bg-url-rtl: url("../../images/select-bg-dark-rtl.svg?v=5e1bba");
   --permissions-sliders-oddCol-bg: var(--template-bg-dark);
   --respTable-border-bottom: 1em solid #007db0;
   --treeselect-line-color: #fff6;

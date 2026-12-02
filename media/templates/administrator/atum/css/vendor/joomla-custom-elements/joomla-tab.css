@@ -272,6 +272,17 @@ joomla-tab[view="accordion"] #permissions-sliders > joomla-tab-element[active] {
     font-weight: 700;
   }
 
+  joomla-tab[view="accordion"] #permissions-sliders > joomla-tab-element[active] .respTable td:nth-child(2) {
+    text-align: start;
+  }
+
+  joomla-tab[view="accordion"] #permissions-sliders > joomla-tab-element[active] .respTable td:nth-child(2):before {
+    float: none;
+    margin-block-end: .5rem;
+    padding-inline-end: 0;
+    display: block;
+  }
+
   joomla-tab[view="accordion"] #permissions-sliders > joomla-tab-element[active] .respTable td:first-child {
     font-weight: 700;
   }
@@ -282,6 +293,16 @@ joomla-tab[view="accordion"] #permissions-sliders > joomla-tab-element[active] {
 
   joomla-tab[view="accordion"] #permissions-sliders > joomla-tab-element[active] .oddCol {
     background: var(--permissions-sliders-oddCol);
+  }
+
+  joomla-tab[view="accordion"] #permissions-sliders .respTable td:nth-child(2) .d-flex {
+    flex-direction: column;
+    align-items: stretch !important;
+  }
+
+  joomla-tab[view="accordion"] #permissions-sliders .respTable td:nth-child(2) select {
+    inline-size: 100%;
+    max-inline-size: 100%;
   }
 }
 
