@@ -1752,17 +1752,17 @@
         },
         {
             "name": "joomla/filter",
-            "version": "dev-4x-performance-quadratic",
-            "version_normalized": "dev-4x-performance-quadratic",
+            "version": "4.1.2",
+            "version_normalized": "4.1.2.0",
             "source": {
                 "type": "git",
-                "url": "git@github.com:joomla-framework/security-filter.git",
-                "reference": "d92b062ca973ac849770106340fb765bf670b13c"
+                "url": "https://github.com/joomla-framework/filter.git",
+                "reference": "8b9264f459f9a50651cdbeb30ed6b35892302bc3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/joomla-framework/security-filter/zipball/d92b062ca973ac849770106340fb765bf670b13c",
-                "reference": "d92b062ca973ac849770106340fb765bf670b13c",
+                "url": "https://api.github.com/repos/joomla-framework/filter/zipball/8b9264f459f9a50651cdbeb30ed6b35892302bc3",
+                "reference": "8b9264f459f9a50651cdbeb30ed6b35892302bc3",
                 "shasum": ""
             },
             "require": {
@@ -1779,7 +1779,7 @@
             "suggest": {
                 "joomla/language": "Required only if you want to use `OutputFilter::stringURLSafe`."
             },
-            "time": "2026-11-19T09:24:26+00:00",
+            "time": "2026-11-24T16:01:09+00:00",
             "type": "joomla-package",
             "installation-source": "dist",
             "autoload": {
@@ -1787,11 +1787,7 @@
                     "Joomla\\Filter\\": "src/"
                 }
             },
-            "autoload-dev": {
-                "psr-4": {
-                    "Joomla\\Filter\\Tests\\": "Tests/"
-                }
-            },
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "GPL-2.0-or-later"
             ],
@@ -1803,19 +1799,9 @@
                 "joomla"
             ],
             "support": {
-                "source": "https://github.com/joomla-framework/security-filter/tree/4x-performance-quadratic",
-                "issues": "https://github.com/joomla-framework/security-filter/issues"
+                "issues": "https://github.com/joomla-framework/filter/issues",
+                "source": "https://github.com/joomla-framework/filter/tree/4.1.2"
             },
-            "funding": [
-                {
-                    "type": "github",
-                    "url": "https://github.com/joomla"
-                },
-                {
-                    "type": "custom",
-                    "url": "https://community.joomla.org/sponsorship-campaigns.html"
-                }
-            ],
             "install-path": "../joomla/filter"
         },
         {

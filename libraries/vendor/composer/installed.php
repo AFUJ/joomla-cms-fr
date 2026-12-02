@@ -3,7 +3,7 @@
         'name' => 'joomla/joomla-cms',
         'pretty_version' => 'dev-6.2-dev',
         'version' => 'dev-6.2-dev',
-        'reference' => 'd8936d8c74a39546e0ff18633ccd3c3ff87dbdbb',
+        'reference' => 'c4e28fad1c78313343759b8af2d656706f8ed026',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../../',
         'aliases' => array(),
@@ -254,14 +254,12 @@
             'dev_requirement' => false,
         ),
         'joomla/filter' => array(
-            'pretty_version' => 'dev-4x-performance-quadratic',
-            'version' => 'dev-4x-performance-quadratic',
-            'reference' => 'd92b062ca973ac849770106340fb765bf670b13c',
+            'pretty_version' => '4.1.2',
+            'version' => '4.1.2.0',
+            'reference' => '8b9264f459f9a50651cdbeb30ed6b35892302bc3',
             'type' => 'joomla-package',
             'install_path' => __DIR__ . '/../joomla/filter',
-            'aliases' => array(
-                0 => '4.1.2',
-            ),
+            'aliases' => array(),
             'dev_requirement' => false,
         ),
         'joomla/http' => array(
@@ -285,7 +283,7 @@
         'joomla/joomla-cms' => array(
             'pretty_version' => 'dev-6.2-dev',
             'version' => 'dev-6.2-dev',
-            'reference' => 'd8936d8c74a39546e0ff18633ccd3c3ff87dbdbb',
+            'reference' => 'c4e28fad1c78313343759b8af2d656706f8ed026',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../../',
             'aliases' => array(),
@@ -567,8 +565,8 @@
         'psr/http-factory-implementation' => array(
             'dev_requirement' => false,
             'provided' => array(
-                0 => '^1.0',
-                1 => '1.0',
+                0 => '1.0',
+                1 => '^1.0',
             ),
         ),
         'psr/http-message' => array(
@@ -583,8 +581,8 @@
         'psr/http-message-implementation' => array(
             'dev_requirement' => false,
             'provided' => array(
-                0 => '^1.1 || ^2.0',
-                1 => '1.0',
+                0 => '1.0',
+                1 => '^1.1 || ^2.0',
             ),
         ),
         'psr/link' => array(

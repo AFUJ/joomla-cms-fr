@@ -1,14 +1,14 @@
-# AFUJ : Joomla! CMS™ — Version 6.2.1 avec pack fr-FR
+# AFUJ : Joomla! CMS™ — Version 6.2.2 avec pack fr-FR
 
 ![Dernière release](https://img.shields.io/github/v/release/AFUJ/joomla-cms-fr?color=green&include_prereleases&label=release&style=for-the-badge)
 
 ## Description
 
-Joomla! 6.2.1 avec le pack français **6.2.1.1**, les traductions des éléments créés à l'installation et un accès privilégié aux ressources de la communauté francophone.
+Joomla! 6.2.2 avec le pack français **6.2.2.1**, les traductions des éléments créés à l'installation et un accès privilégié aux ressources de la communauté francophone.
 
 ## 1 — Aperçu
 
-- Paquet complet destiné à une **nouvelle installation** de Joomla! 6.2.1 en français.
+- Paquet complet destiné à une **nouvelle installation** de Joomla! 6.2.2 en français.
 - Langue française pour le site, l'administration et l'API.
 - Menus, modules, groupes d'utilisateurs, catégories et tâches planifiées francisés à l'installation MySQL.
 - Téléchargements : [releases de ce dépôt](https://github.com/AFUJ/joomla-cms-fr/releases).

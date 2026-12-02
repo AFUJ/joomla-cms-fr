@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInitc5d04e5f4a467c4d167dc0fdebc2b909
+class ComposerStaticInitd37bff13305ba8408f65eb8176f07ec7
 {
     public static $files = array (
         '6e3fae29631ef280660b3cdad06f25a8' => __DIR__ . '/..' . '/symfony/deprecation-contracts/function.php',
@@ -443,8 +443,8 @@ class ComposerStaticInitc5d04e5f4a467c4d167dc0fdebc2b909
         ),
         'Jfcherng\\Utility\\' => 
         array (
-            0 => __DIR__ . '/..' . '/jfcherng/php-color-output/src',
-            1 => __DIR__ . '/..' . '/jfcherng/php-mb-string/src',
+            0 => __DIR__ . '/..' . '/jfcherng/php-mb-string/src',
+            1 => __DIR__ . '/..' . '/jfcherng/php-color-output/src',
         ),
         'Jfcherng\\Diff\\' => 
         array (
@@ -4015,9 +4015,9 @@ class ComposerStaticInitc5d04e5f4a467c4d167dc0fdebc2b909
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInitc5d04e5f4a467c4d167dc0fdebc2b909::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInitc5d04e5f4a467c4d167dc0fdebc2b909::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInitc5d04e5f4a467c4d167dc0fdebc2b909::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInitd37bff13305ba8408f65eb8176f07ec7::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInitd37bff13305ba8408f65eb8176f07ec7::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInitd37bff13305ba8408f65eb8176f07ec7::$classMap;
 
         }, null, ClassLoader::class);
     }
